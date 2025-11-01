@@ -1,0 +1,33 @@
+name: svg_vg_repro
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.11.0-81.0.dev
+
+dependencies:
+  file_picker: ^10.3.3
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  vector_graphics: ^1.1.19
+  vector_graphics_compiler: ^1.1.19
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pet/
+    - assets/pet/1/
+    - assets/pet/2/
+    - assets/pet/3/
+    - assets/pet_vg/1/
+    - assets/pet_vg/2/
+    - assets/pet_vg/3/
